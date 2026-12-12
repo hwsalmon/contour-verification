@@ -3,7 +3,7 @@ import contextlib, io, queue, re, struct, threading, time, traceback, zlib
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 
-APP_TITLE = 'SGRT DICOM Tool  -  review, fix & export structures for Luna'
+APP_TITLE = 'Contour Verification  -  review, fix & export structures for Luna'
 ERR_RED = '#e53935'
 WARN_ORANGE = '#fb8c00'
 PALETTE = ['#1976d2', '#2e7d32', '#8e24aa', '#f57c00', '#00838f', '#6d4c41', '#d81b60', '#7cb342', '#5c6bc0', '#546e7a']

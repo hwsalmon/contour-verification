@@ -17,7 +17,7 @@ jobs:
       - run: python tools/make_app.py --exe
       - uses: actions/upload-artifact@v4
         with:
-          name: SGRT_DICOM_Tool-${{ matrix.os }}
+          name: ContourVerification-${{ matrix.os }}
           path: dist/*
   publish:
     if: startsWith(github.ref, 'refs/tags/')

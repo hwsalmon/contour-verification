@@ -1,4 +1,4 @@
-# sgrt_dicom.py – Monaco → Luna SGRT helper
+# Contour Verification – Monaco → Luna SGRT helper (engine: sgrt_dicom.py)
 
 Mosaiq export folder = the reference (its CT defines Patient ID / Study / Frame of Reference / CT slice UIDs).
 
@@ -18,11 +18,11 @@ Output keeps the input file flavour (raw implicit-VR, like the Mosaiq files); ad
 
 ## GUI application
 
-`SGRT_DICOM_Tool.py` (project root) is the single-file GUI (needs Python 3 with tkinter + `pydicom numpy shapely`):
+`ContourVerification.py` (project root) is the single-file GUI (needs Python 3 with tkinter + `pydicom numpy shapely`):
 
-    python3 SGRT_DICOM_Tool.py
+    python3 ContourVerification.py
 
-`dist/SGRT_DICOM_Tool` is the standalone build of the same app (no Python needed, Linux x86-64).
+`dist/ContourVerification` is the standalone build of the same app (no Python needed, Linux x86-64).
 PyInstaller only builds for the OS it runs on - to get a Windows .exe, copy this folder to a Windows PC and run
 `pip install pydicom numpy shapely pyinstaller` then `python tools\make_app.py --exe`.
 

@@ -1,4 +1,4 @@
-# SGRT DICOM Tool
+# Contour Verification
 
 Desktop tool (Python/tkinter) for checking and repairing RTSTRUCT contours exported from Mosaiq or Monaco and
 relabelling them so they link to the Mosaiq patient/CT identifiers when imported into an SGRT system (e.g. Luna).
@@ -16,7 +16,7 @@ No patient data is included in this repository - never commit DICOM files.**
 Download the binary for your OS from [Releases](../../releases) (no Python needed), or:
 
     pip install -r requirements.txt
-    python3 SGRT_DICOM_Tool.py
+    python3 ContourVerification.py
 
 Command-line engine (scan / check / fix / compare / relabel / verify): `python3 tools/sgrt_dicom.py -h`.
 See `tools/README.md` for the workflow. Build executables with `python tools/make_app.py --exe` (builds for the OS it runs on;
